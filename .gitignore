@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.env
+*.bak
+models/ollama/
+tools/ollama/
+tools/ollama-windows-amd64.zip

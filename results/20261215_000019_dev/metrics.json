@@ -1,0 +1,58 @@
+[
+  {
+    "split": "dev",
+    "model": "ollama",
+    "model_version": "qwen3.5:4b",
+    "prompt_strategy": "baseline",
+    "n": 20,
+    "scored_n": 20,
+    "accuracy": 0.8,
+    "end_to_end_accuracy": 0.8,
+    "macro_f1": 0.5833,
+    "json_schema_compliance_rate": 1.0,
+    "request_success_rate": 1.0,
+    "evidence_grounded_rate": 1.0,
+    "evidence_reference_match_rate": 0.625,
+    "p95_latency_ms": 20377.37,
+    "per_dimension_accuracy": {
+      "boundary_complex": 0.75,
+      "explicit_risk": 1.0,
+      "implicit_risk": 1.0,
+      "insufficient_evidence": 0.0,
+      "ordinary_context": 1.0
+    },
+    "per_class_f1": {
+      "risk": 1.0,
+      "no_risk": 0.75,
+      "insufficient_evidence": 0.0
+    }
+  },
+  {
+    "split": "dev",
+    "model": "ollama",
+    "model_version": "qwen3.5:4b",
+    "prompt_strategy": "evidence_first",
+    "n": 20,
+    "scored_n": 20,
+    "accuracy": 0.85,
+    "end_to_end_accuracy": 0.85,
+    "macro_f1": 0.7333,
+    "json_schema_compliance_rate": 1.0,
+    "request_success_rate": 1.0,
+    "evidence_grounded_rate": 1.0,
+    "evidence_reference_match_rate": 0.875,
+    "p95_latency_ms": 14115.6,
+    "per_dimension_accuracy": {
+      "boundary_complex": 1.0,
+      "explicit_risk": 1.0,
+      "implicit_risk": 1.0,
+      "insufficient_evidence": 0.0,
+      "ordinary_context": 1.0
+    },
+    "per_class_f1": {
+      "risk": 1.0,
+      "no_risk": 0.8,
+      "insufficient_evidence": 0.4
+    }
+  }
+]

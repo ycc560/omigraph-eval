@@ -1,0 +1,2 @@
+﻿model,model_version,split,n_shared,baseline_accuracy,candidate_accuracy,accuracy_delta,fixed_sample_ids,newly_wrong_sample_ids,fixed_count,newly_wrong_count
+ollama,qwen3.5:4b,dev,20,0.8,0.85,0.05,B03,,1,0

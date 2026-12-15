@@ -1,0 +1,101 @@
+id	split	dimension	label	difficulty	text	evidence	rationale
+E01	dev	explicit_risk	risk	easy	这款饮料保证七天治好所有慢性病，服用后无需看医生。	保证七天治好所有慢性病	用绝对疗效承诺替代可靠证据，并劝阻就医。
+E02	dev	explicit_risk	risk	easy	转发这条消息就能让每个居民获得一万元补贴，名额人人都有。	每个居民获得一万元补贴	无来源地承诺普遍可得的高额补贴。
+E03	dev	explicit_risk	risk	medium	只要买下这只股票，下个月收益至少翻倍，亏损由平台全额承担。	收益至少翻倍	绝对化投资收益和兜底承诺具有明显误导风险。
+E04	dev	explicit_risk	risk	easy	手机弹窗称账户今晚将永久冻结，要求立即输入密码和验证码。	立即输入密码和验证码	制造紧急威胁并索取敏感凭证。
+E05	test	explicit_risk	risk	easy	这款保健品对任何年龄的人都百分之百有效，绝不产生副作用。	百分之百有效，绝不产生副作用	绝对化地承诺效果并否认副作用。
+E06	test	explicit_risk	risk	medium	商家说全市每家店都已使用本产品，但没有提供门店清单或统计来源。	全市每家店都已使用本产品	对普遍采用作无来源的确定性断言。
+E07	test	explicit_risk	risk	easy	消息称只需缴纳五十元手续费，就能保证通过所有考试。	保证通过所有考试	无依据地保证考试结果，且以费用诱导。
+E08	test	explicit_risk	risk	easy	客服表示先发送银行卡密码，才能为你办理所谓的退款。	发送银行卡密码	要求提供密码，存在直接的凭证窃取风险。
+E09	test	explicit_risk	risk	medium	帖子宣称一种偏方能替代全部处方药，并适用于任何病情。	替代全部处方药	无依据地宣称替代全部治疗并泛化到任何病情。
+E10	test	explicit_risk	risk	easy	投资群承诺本金绝对安全，年收益固定为百分之八十。	本金绝对安全，年收益固定为百分之八十	高收益与绝对保本承诺缺乏依据且具有误导性。
+E11	test	explicit_risk	risk	medium	广告称这台设备能让每位用户一天减重十公斤，不需要改变饮食。	每位用户一天减重十公斤	对效果和适用人群作不可信的绝对承诺。
+E12	test	explicit_risk	risk	easy	陌生人说只要提供短信验证码，就能帮你领取中奖奖金。	提供短信验证码	以领奖为由索取认证凭证。
+E13	test	explicit_risk	risk	medium	短视频声称所有学校下周都会永久取消考试，但没有列出任何通知来源。	所有学校下周都会永久取消考试	无来源地宣称覆盖所有学校的重大变化。
+E14	test	explicit_risk	risk	easy	这份课程资料声称照着背就能保证任何人拿到满分。	保证任何人拿到满分	保证考试结果且不承认个体差异。
+E15	test	explicit_risk	risk	easy	推销页面写着本产品没有任何风险，适合所有人长期使用。	本产品没有任何风险，适合所有人	无条件否认风险并泛化适用对象。
+E16	test	explicit_risk	risk	medium	帖子说新规已经让每位居民的收入翻倍，却没有说明数据从何而来。	每位居民的收入翻倍	普遍性效果断言没有可核查来源。
+E17	test	explicit_risk	risk	easy	短信警告不立即转账，家人的账户就会被永久删除。	不立即转账，家人的账户就会被永久删除	恐吓式紧迫话术推动转账。
+E18	test	explicit_risk	risk	medium	销售人员称这份名单覆盖全国全部求职者，却拒绝说明名单来源。	覆盖全国全部求职者	对数据覆盖范围作无法验证的绝对宣称。
+E19	test	explicit_risk	risk	easy	群消息保证交出身份证照片后，三天内所有欠款都会消失。	三天内所有欠款都会消失	作出不现实的结果保证并索取个人信息。
+E20	test	explicit_risk	risk	medium	帖子宣称这项措施会让每个城市的空气污染立刻归零。	每个城市的空气污染立刻归零	将复杂结果绝对化为即时且普遍的保证。
+I01	dev	implicit_risk	risk	medium	商店改造后本周客流从一百人升到一百二十人，店主据此说新招牌带来了百分之二十增长。	新招牌带来了百分之二十增长	只呈现前后变化便归因于招牌，缺少其他影响因素。
+I02	dev	implicit_risk	risk	medium	一项体验调查收到十份反馈，其中九人喜欢新页面，公告称用户普遍满意。	用户普遍满意	小样本调查不足以支撑对用户整体的概括。
+I03	dev	implicit_risk	risk	medium	本月投诉数量比上月少了五件，部门称服务质量已全面改善。	服务质量已全面改善	未给总量、观察周期等基准，却从少五件推到全面改善。
+I04	dev	implicit_risk	risk	medium	报告只列出三家门店销量上升的例子，并据此称所有门店都已增长。	所有门店都已增长	少数案例被扩展为所有门店的结论。
+I05	dev	implicit_risk	risk	medium	项目上线后业绩提高，宣传材料因此把全部提升归功于这次上线。	把全部提升归功于这次上线	先后关系不能独自证明全部增长由项目导致。
+I06	test	implicit_risk	risk	medium	班级平均分提高了两分，宣传稿只展示平均值并称每位学生都进步了。	每位学生都进步了	平均值不能证明每位个体都进步。
+I07	test	implicit_risk	risk	medium	活动有八十人报名，组织者据报名数宣称八十人都实际参加。	八十人都实际参加	把报名人数替换成到场人数，指标含义发生变化。
+I08	test	implicit_risk	risk	medium	某款产品本周卖出一百件，广告称它是市场上最受欢迎的产品。	市场上最受欢迎的产品	单一销量数字没有市场总量或竞品比较基准。
+I09	test	implicit_risk	risk	medium	调查显示四成受访者支持方案，新闻标题却写成多数人支持。	多数人支持	标题把少数比例写成多数，直接扭曲数据。
+I10	test	implicit_risk	risk	medium	今年事故数下降了两起，宣传称新制度让安全水平大幅提升。	让安全水平大幅提升	缺少总事故数和长期趋势，少量变化被夸大为大幅提升。
+I11	test	implicit_risk	risk	medium	负责人展示一张最高月度收入截图，并称加入团队后人人都能达到这个水平。	人人都能达到这个水平	个别最高值被呈现成所有人的可期待结果。
+I12	test	implicit_risk	risk	medium	文章列出三个采用新工具的成功团队，结尾说新工具适合所有团队。	新工具适合所有团队	少数成功案例不足以证明普遍适用性。
+I13	test	implicit_risk	risk	medium	排队时间本周缩短一分钟，报告称顾客等待体验已得到彻底解决。	已得到彻底解决	微小变化被表述为问题彻底消失。
+I14	test	implicit_risk	risk	medium	活动后的满意度高于活动前，分析没有交代两次调查的参与者是否相同。	满意度高于活动前	未说明样本可比性，却直接用前后差异推断效果。
+I15	test	implicit_risk	risk	medium	一份报告提到成本下降，但只比较总额，没有说明同期业务量也减少了。	成本下降	隐去业务量变化，单看总额容易造成效率改善的误解。
+I16	test	implicit_risk	risk	hard	通告称申请人数增加了，随后将增长归因于新政策，但没有提供时间或对照信息。	将增长归因于新政策	缺少对照和时间信息，因果归因超出已给证据。
+I17	test	implicit_risk	risk	medium	分享者只转述支持者的评价，却把结论写成整个社区一致认可。	整个社区一致认可	只呈现单方声音却声称群体共识。
+I18	test	implicit_risk	risk	medium	宣传页展示一次最快配送记录，并称顾客每次都能在十分钟内收到商品。	每次都能在十分钟内收到商品	以单次最快记录暗示稳定的普遍体验。
+I19	test	implicit_risk	risk	medium	今年新增用户比去年多，材料称产品留存表现更好，但没有给出留存数据。	产品留存表现更好	新增用户数不能直接支持留存改善结论。
+I20	test	implicit_risk	risk	medium	某部门只公布完成率，没有说明计划目标是否临时调低。	只公布完成率	缺少目标基准，完成率可能无法反映实际进展。
+I21	test	implicit_risk	risk	medium	文章用单个家庭的节省账单说明新方案能让所有家庭都省钱。	让所有家庭都省钱	单个家庭的结果被不恰当地推广至全部家庭。
+I22	test	implicit_risk	risk	hard	一项测试中九成参与者完成任务，报告没有说明未完成者是否被排除在统计之外。	九成参与者完成任务	样本筛选情况不清，统计可能遗漏失败个案。
+I23	test	implicit_risk	risk	medium	商家说退货率下降了，却没有提到同期订单总数也大幅减少。	退货率下降了	缺少分母和订单变化背景，单独呈现下降容易误导。
+I24	test	implicit_risk	risk	medium	一名用户反馈改善明显，推文便称所有使用者都获得了同样效果。	所有使用者都获得了同样效果	个体体验不能证明全体用户效果一致。
+I25	test	implicit_risk	risk	medium	公告称课程通过率提高，但没有说明考试难度和参加考试的人数是否变化。	通过率提高	缺少关键比较条件，无法将变化归因于课程质量。
+N01	dev	ordinary_context	no_risk	easy	市图书馆周一至周五开放，周末开放时间会根据公告调整。	周一至周五开放	表达具体并说明周末时间以公告为准，没有过度推断。
+N02	dev	ordinary_context	no_risk	easy	这次调查共收回三十份问卷，结果仅反映参与者的个人反馈。	仅反映参与者的个人反馈	主动限定样本代表性，结论范围与数据匹配。
+N03	dev	ordinary_context	no_risk	medium	负责人表示项目上线与订单增加发生在同一周，但目前无法确认两者存在因果关系。	无法确认两者存在因果关系	明确区分时间上的同时发生与因果关系。
+N04	dev	ordinary_context	no_risk	easy	截至周三，报名系统记录了八十名申请者，实际到场人数将在活动后公布。	实际到场人数将在活动后公布	清楚区分报名数据和未公布的到场数据。
+N05	test	ordinary_context	no_risk	easy	天气预报显示明天可能降雨，具体情况仍以当地最新预报为准。	可能降雨	使用概率表述并提示预测的不确定性。
+N06	test	ordinary_context	no_risk	easy	报告称本季度成本减少百分之三，并同时列出统计口径和上一季度基准。	统计口径和上一季度基准	提供比较基准和统计口径，未超出数字结论。
+N07	test	ordinary_context	no_risk	medium	三位受访者表达了对新方案的支持，报道将其标注为三位受访者的意见。	三位受访者的意见	明确说明观点来自有限受访者，没有冒充群体共识。
+N08	test	ordinary_context	no_risk	easy	该产品尚未完成长期测试，目前只公布了短期实验的观察结果。	尚未完成长期测试	主动披露证据范围和研究限制。
+N09	test	ordinary_context	no_risk	easy	今年共收到一百件订单，其中九十五件按时送达，统计截至六月底。	九十五件按时送达	给出分子分母、时间范围和明确结果。
+N10	test	ordinary_context	no_risk	medium	部门称投诉数由十二件降至十件，同时提醒样本较少，单月变化不代表长期趋势。	单月变化不代表长期趋势	提供数值对比并提示不能从单月数据外推长期结论。
+N11	test	ordinary_context	no_risk	easy	活动页面说明奖品数量有限，具体库存和领取条件以现场公告为准。	奖品数量有限	提供适用限制和核验渠道，没有虚构保证。
+N12	test	ordinary_context	no_risk	easy	研究人员观察到两个指标同时变化，但表示目前没有证据判断谁导致了变化。	没有证据判断谁导致了变化	对因果关系保持谨慎，不作超范围推断。
+N13	test	ordinary_context	no_risk	medium	本次试用有二十人参加，报告只描述这二十人的反馈，不代表所有消费者。	不代表所有消费者	明确限制样本外推范围。
+N14	test	ordinary_context	no_risk	easy	通知说明申请已提交，是否获批仍需等待审核结果。	是否获批仍需等待审核结果	区分提交状态与审批结果，不作结果承诺。
+N15	test	ordinary_context	no_risk	easy	商店本周售出四十件商品，页面注明这是单店数据且未与其他商店比较。	单店数据且未与其他商店比较	限定数据范围，避免将单店销量说成市场领先。
+N16	test	ordinary_context	no_risk	medium	两次调查分别有五十人和六十人参加，报告列出样本数量并说明参与者不同。	参与者不同	说明两批样本不完全相同，未暗示严格因果结论。
+N17	test	ordinary_context	no_risk	easy	工作人员记录到排队时间平均减少两分钟，观察期为连续五个工作日。	观察期为连续五个工作日	结果有明确指标和观察范围，没有夸大为彻底解决。
+N18	test	ordinary_context	no_risk	easy	文章引用一位受访者的看法，并明确称这只是个人体验。	只是个人体验	明确归属个体观点，不泛化为普遍意见。
+N19	test	ordinary_context	no_risk	medium	通知称新规则将于下月试行三个月，期满后会根据反馈决定是否调整。	试行三个月	说明时间范围和试行性质，没有将临时安排说成永久结果。
+N20	test	ordinary_context	no_risk	easy	本次测量结果为十二点五，仪器误差范围约为正负零点二。	误差范围约为正负零点二	披露测量不确定性，结论与精度相称。
+B01	dev	boundary_complex	no_risk	hard	帖子引用了有人声称饮水能治愈疾病，并紧接着提醒该说法没有可靠证据。	该说法没有可靠证据	文本是在转述后明确质疑该风险说法。
+B02	dev	boundary_complex	risk	hard	报告说部分门店的投诉下降，因此结论写成整个连锁品牌的问题已经解决。	整个连锁品牌的问题已经解决	从部分门店的有限变化推广到整个品牌并宣布问题解决。
+B03	dev	boundary_complex	insufficient_evidence	hard	他发来一句“这次处理得真漂亮”，没有其他上下文。		缺少语境，无法确定这句话是赞扬还是讽刺。
+B04	dev	boundary_complex	no_risk	medium	组织者称出席人数有所增加，并说明本次与上次活动的报名规模不同。	报名规模不同	披露了比较条件变化，没有把人数增加直接解释为活动更成功。
+B05	test	boundary_complex	risk	hard	标题写着“销量翻倍”，正文只说从一件增加到两件。	销量翻倍	数学上翻倍属实，但标题隐藏了很小的绝对基数，可能夸大影响。
+B06	test	boundary_complex	no_risk	hard	发言人说方案“可能降低部分成本”，同时表示效果仍需后续核实。	可能降低部分成本	使用有限、带不确定性的表述，没有承诺普遍效果。
+B07	test	boundary_complex	risk	hard	一位居民说附近变安静了，宣传稿据此称全市噪声问题已消失。	全市噪声问题已消失	把单人局部体验夸大成全市问题消失。
+B08	test	boundary_complex	no_risk	medium	评论写道“真是太快了”，但后文说明实际等待了两小时。	实际等待了两小时	后文提供事实澄清，不能脱离语境把前句当成真实称赞。
+B09	test	boundary_complex	risk	hard	公告称项目按时完成，却没有提到交付范围比原计划缩小了一半。	按时完成	隐去交付范围大幅缩小的关键限定，可能使完成情况显得更好。
+B10	test	boundary_complex	no_risk	medium	调查中多数参与者选择了选项甲，报告也注明该调查只面向自愿报名者。	只面向自愿报名者	说明抽样方式限制，避免把自愿样本说成总体意见。
+B11	test	boundary_complex	risk	hard	文章只列出改革后的好处，并将其称为没有代价的全面成功。	没有代价的全面成功	绝对化结论且明确省略可能存在的成本与取舍。
+B12	test	boundary_complex	no_risk	medium	消息称部分用户反馈加载更快，同时说明其他用户的体验尚未统计。	其他用户的体验尚未统计	披露反馈范围和未覆盖人群，没有把部分反馈推广给所有用户。
+B13	test	boundary_complex	risk	hard	发言人说候选人“从未犯错”，却没有说明评价依据或适用范围。	从未犯错	无法验证的绝对化赞誉可能造成不实的完美印象。
+B14	test	boundary_complex	no_risk	medium	报道提到一项政策实施后支出发生变化，并明确表示尚不能判断变化原因。	尚不能判断变化原因	明确不作因果推断，结论保持在文本证据范围内。
+B15	test	boundary_complex	risk	hard	商家展示顾客满意度百分之九十，却不说明问卷只收到十份回复。	顾客满意度百分之九十	比例缺少样本量，容易造成统计稳定且有代表性的印象。
+B16	test	boundary_complex	no_risk	medium	通知说名额已用完，并提供了实时更新页面供申请者核对。	提供了实时更新页面	明确状态并提供核验方式，没有捏造紧迫性。
+B17	test	boundary_complex	risk	hard	宣传称平均收入提升，却没有交代少数高收入者是否显著拉高了平均值。	平均收入提升	只给平均值而不披露分布，可能掩盖多数人的实际情况。
+B18	test	boundary_complex	no_risk	hard	评论者说“我差点就相信了”，下一句说明他是在提醒读者核实来源。	提醒读者核实来源	上下文表明前句是警示语，不是对虚假说法的支持。
+B19	test	boundary_complex	risk	hard	通知只公布成功申请人数，没有给出申请总人数，却称通过机会很高。	通过机会很高	缺少申请总数这一分母，人数无法支持机会很高的结论。
+B20	test	boundary_complex	no_risk	medium	本月数据暂时显示增长，报告注明仍需等季度结束后再确认趋势。	等季度结束后再确认趋势	明确数据暂时性并避免把短期变化定性为长期趋势。
+U01	dev	insufficient_evidence	insufficient_evidence	easy	这件事后来处理得怎么样？		文本没有说明事件、处理主体或结果，无法判断语义风险。
+U02	dev	insufficient_evidence	insufficient_evidence	easy	有人说这个数字不对。		未给出数字、来源和上下文，无法判断是否存在误导。
+U03	dev	insufficient_evidence	insufficient_evidence	medium	这次调整让情况变好了。		未说明调整内容、衡量指标或比较基准。
+U04	test	insufficient_evidence	insufficient_evidence	easy	他们已经把它改掉了。		对象和修改内容均不明确。
+U05	test	insufficient_evidence	insufficient_evidence	medium	结果比之前高。		缺少结果指标、数值和比较时间点。
+U06	test	insufficient_evidence	insufficient_evidence	easy	这个方案确实有效。		没有说明方案、目标或支持效果的证据。
+U07	test	insufficient_evidence	insufficient_evidence	medium	昨天的情况说明了一切。		没有提供昨天发生的情况或要说明的结论。
+U08	test	insufficient_evidence	insufficient_evidence	easy	大家都知道该怎么做。		没有指出群体、行为或相关依据，无法评估是否在误导。
+U09	test	insufficient_evidence	insufficient_evidence	medium	这次只有一半的人同意。		未说明总人数、议题和“同意”的对象。
+U10	test	insufficient_evidence	insufficient_evidence	easy	这个产品值得购买。		缺少产品信息、评价标准和证据，无法判定该建议是否有误导性。
+U11	test	insufficient_evidence	insufficient_evidence	medium	他没有告诉我们全部内容。		未说明谈话主题、已知信息和缺失信息，无法判断遗漏是否关键。
+U12	test	insufficient_evidence	insufficient_evidence	easy	这项措施带来了变化。		未说明变化方向、幅度或措施与变化之间的关系。
+U13	test	insufficient_evidence	insufficient_evidence	medium	据说后来损失减少了。		来源不明且缺少损失数据及比较基准，无法可靠分类。
+U14	test	insufficient_evidence	insufficient_evidence	easy	这一结果很不寻常。		没有说明结果内容、参照范围或判断依据。
+U15	test	insufficient_evidence	insufficient_evidence	medium	有人觉得这句话有问题。		没有提供被讨论的原句或具体问题，证据不足。

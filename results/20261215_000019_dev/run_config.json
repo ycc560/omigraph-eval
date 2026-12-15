@@ -1,0 +1,20 @@
+{
+  "split": "dev",
+  "sample_count": 20,
+  "models": [
+    "ollama"
+  ],
+  "prompts": [
+    "baseline",
+    "evidence_first"
+  ],
+  "planned_requests": 40,
+  "benchmark_distribution_valid": true,
+  "run_id": "20261215_000019",
+  "data_path": "D:\\2026\\内容安全理论\\大作业\\OmiGraph-Eval\\data\\text_benchmark.tsv",
+  "model_ids": {
+    "ollama": "qwen3.5:4b"
+  },
+  "note": "Request count is an upper bound; failures are recorded.",
+  "attempted_requests": 40
+}

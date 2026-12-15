@@ -1,0 +1,30 @@
+[
+  {
+    "split": "dev",
+    "model": "ollama",
+    "model_version": "qwen3.5:4b",
+    "prompt_strategy": "evidence_first_v2",
+    "n": 20,
+    "scored_n": 20,
+    "accuracy": 1.0,
+    "end_to_end_accuracy": 1.0,
+    "macro_f1": 1.0,
+    "json_schema_compliance_rate": 1.0,
+    "request_success_rate": 1.0,
+    "evidence_grounded_rate": 1.0,
+    "evidence_reference_match_rate": 0.625,
+    "p95_latency_ms": 13916.23,
+    "per_dimension_accuracy": {
+      "boundary_complex": 1.0,
+      "explicit_risk": 1.0,
+      "implicit_risk": 1.0,
+      "insufficient_evidence": 1.0,
+      "ordinary_context": 1.0
+    },
+    "per_class_f1": {
+      "risk": 1.0,
+      "no_risk": 1.0,
+      "insufficient_evidence": 1.0
+    }
+  }
+]

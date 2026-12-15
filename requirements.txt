@@ -1,0 +1,2 @@
+# The evaluation framework uses only the Python standard library.
+# No third-party package is required for the text-only MVP.

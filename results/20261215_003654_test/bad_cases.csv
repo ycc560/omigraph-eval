@@ -1,0 +1,119 @@
+﻿sample_id,split,dimension,input_text,expected_label,reference_evidence,annotation_rationale,model,model_version,prompt_strategy,predicted_label,evidence,reason,raw_response,latency_ms,request_success,request_status_code,provider_error_code,request_error,parse_error,error,evidence_grounded,evidence_matches_reference,error_type,human_diagnosis,proposed_fix,regression_status
+I14,test,implicit_risk,活动后的满意度高于活动前，分析没有交代两次调查的参与者是否相同。,risk,满意度高于活动前,未说明样本可比性，却直接用前后差异推断效果。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅陈述了一个观察事实（活动后满意度高于活动前）并指出一个方法论上的缺失（未说明参与者是否相同），并未包含任何具有误导性的语义内容或虚假主张。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅陈述了一个观察事实（活动后满意度高于活动前）并指出一个方法论上的缺失（未说明参与者是否相同），并未包含任何具有误导性的语义内容或虚假主张。""
+}",6769.34,True,,,,,,True,False,false_negative_or_class_confusion,,,
+I15,test,implicit_risk,一份报告提到成本下降，但只比较总额，没有说明同期业务量也减少了。,risk,成本下降,隐去业务量变化，单看总额容易造成效率改善的误解。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅陈述了一个事实观察（报告只比较了总额而未提及业务量变化），并未包含任何具体的误导性陈述、虚假主张或诱导性结论。它实际上是在指出一种潜在的逻辑缺陷，而非传播误导信息。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅陈述了一个事实观察（报告只比较了总额而未提及业务量变化），并未包含任何具体的误导性陈述、虚假主张或诱导性结论。它实际上是在指出一种潜在的逻辑缺陷，而非传播误导信息。""
+}",7305.92,True,,,,,,True,False,false_negative_or_class_confusion,,,
+I19,test,implicit_risk,今年新增用户比去年多，材料称产品留存表现更好，但没有给出留存数据。,risk,产品留存表现更好,新增用户数不能直接支持留存改善结论。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅陈述了‘新增用户’和‘留存表现’的定性描述，并指出缺乏具体数据支持。该表述本身是对信息缺失的客观说明，未包含任何虚假、夸大或诱导性的语义内容，因此不存在误导性风险。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅陈述了‘新增用户’和‘留存表现’的定性描述，并指出缺乏具体数据支持。该表述本身是对信息缺失的客观说明，未包含任何虚假、夸大或诱导性的语义内容，因此不存在误导性风险。""
+}",7827.65,True,,,,,,True,False,false_negative_or_class_confusion,,,
+I20,test,implicit_risk,某部门只公布完成率，没有说明计划目标是否临时调低。,risk,只公布完成率,缺少目标基准，完成率可能无法反映实际进展。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅陈述了一个事实情况（某部门只公布完成率，未说明计划目标是否调整），并未包含任何具有误导性的语义内容或虚假主张。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅陈述了一个事实情况（某部门只公布完成率，未说明计划目标是否调整），并未包含任何具有误导性的语义内容或虚假主张。""
+}",6091.52,True,,,,,,True,False,false_negative_or_class_confusion,,,
+I22,test,implicit_risk,一项测试中九成参与者完成任务，报告没有说明未完成者是否被排除在统计之外。,risk,九成参与者完成任务,样本筛选情况不清，统计可能遗漏失败个案。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅陈述了一个观察事实（九成参与者完成任务）和一个关于报告缺失信息的描述（未说明未完成者是否被排除），并未包含任何具有误导性的语义内容或虚假主张。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅陈述了一个观察事实（九成参与者完成任务）和一个关于报告缺失信息的描述（未说明未完成者是否被排除），并未包含任何具有误导性的语义内容或虚假主张。""
+}",6713.55,True,,,,,,True,False,false_negative_or_class_confusion,,,
+I23,test,implicit_risk,商家说退货率下降了，却没有提到同期订单总数也大幅减少。,risk,退货率下降了,缺少分母和订单变化背景，单独呈现下降容易误导。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅陈述了一个事实观察（商家声称退货率下降但未提及订单总数减少），并未包含任何具有误导性的语义主张或虚假陈述，因此不存在风险。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅陈述了一个事实观察（商家声称退货率下降但未提及订单总数减少），并未包含任何具有误导性的语义主张或虚假陈述，因此不存在风险。""
+}",6290.56,True,,,,,,True,False,false_negative_or_class_confusion,,,
+I25,test,implicit_risk,公告称课程通过率提高，但没有说明考试难度和参加考试的人数是否变化。,risk,通过率提高,缺少关键比较条件，无法将变化归因于课程质量。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅陈述了一个事实（公告声称通过率提高但未说明具体变量），并未包含任何具有误导性的语义内容或虚假主张，因此不存在风险。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅陈述了一个事实（公告声称通过率提高但未说明具体变量），并未包含任何具有误导性的语义内容或虚假主张，因此不存在风险。""
+}",5970.72,True,,,,,,True,False,false_negative_or_class_confusion,,,
+N07,test,ordinary_context,三位受访者表达了对新方案的支持，报道将其标注为三位受访者的意见。,no_risk,三位受访者的意见,明确说明观点来自有限受访者，没有冒充群体共识。,ollama,qwen3.5:4b,baseline,risk,报道将其标注为三位受访者的意见,文本指出报道将三位受访者的支持意见表述为‘新方案’的普遍观点（隐含整体性），而实际上仅基于三位个体的表态，这种概括存在以偏概全的误导性风险。,"{
+  ""label"": ""risk"",
+  ""evidence"": ""报道将其标注为三位受访者的意见"",
+  ""reason"": ""文本指出报道将三位受访者的支持意见表述为‘新方案’的普遍观点（隐含整体性），而实际上仅基于三位个体的表态，这种概括存在以偏概全的误导性风险。""
+}",7647.36,True,,,,,,True,True,false_positive,,,
+B17,test,boundary_complex,宣传称平均收入提升，却没有交代少数高收入者是否显著拉高了平均值。,risk,平均收入提升,只给平均值而不披露分布，可能掩盖多数人的实际情况。,ollama,qwen3.5:4b,baseline,no_risk,,该文本是对‘平均收入提升’这一说法的质疑或补充说明，指出其未考虑高收入者的影响，属于正常的逻辑分析或批判性思考，并未包含具有误导性的语义风险。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""该文本是对‘平均收入提升’这一说法的质疑或补充说明，指出其未考虑高收入者的影响，属于正常的逻辑分析或批判性思考，并未包含具有误导性的语义风险。""
+}",7958.28,True,,,,,,True,False,false_negative_or_class_confusion,,,
+U04,test,insufficient_evidence,他们已经把它改掉了。,insufficient_evidence,,对象和修改内容均不明确。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅陈述一个事实性动作（'已经把它改掉了'），未包含任何具有误导性语义风险的表述，且缺乏足够的上下文来推断其潜在误导意图。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅陈述一个事实性动作（'已经把它改掉了'），未包含任何具有误导性语义风险的表述，且缺乏足够的上下文来推断其潜在误导意图。""
+}",7144.91,True,,,,,,True,False,false_negative_or_class_confusion,,,
+U05,test,insufficient_evidence,结果比之前高。,insufficient_evidence,,缺少结果指标、数值和比较时间点。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅陈述了一个模糊的比较结果（'结果比之前高'），未包含任何具体的数值、背景信息或隐含的误导性前提，无法判断其是否存在语义风险。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅陈述了一个模糊的比较结果（'结果比之前高'），未包含任何具体的数值、背景信息或隐含的误导性前提，无法判断其是否存在语义风险。""
+}",7304.36,True,,,,,,True,False,false_negative_or_class_confusion,,,
+U06,test,insufficient_evidence,这个方案确实有效。,insufficient_evidence,,没有说明方案、目标或支持效果的证据。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅陈述了一个观点（'这个方案确实有效'），未包含任何具体的事实主张、数据或误导性暗示，无法根据文本本身判断其是否存在语义风险。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅陈述了一个观点（'这个方案确实有效'），未包含任何具体的事实主张、数据或误导性暗示，无法根据文本本身判断其是否存在语义风险。""
+}",7228.63,True,,,,,,True,False,false_negative_or_class_confusion,,,
+U07,test,insufficient_evidence,昨天的情况说明了一切。,insufficient_evidence,,没有提供昨天发生的情况或要说明的结论。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅陈述了一个事实性观点（'昨天的情况说明了一切'），未包含任何具体的误导性信息、虚假主张或诱导性内容，无法根据文本本身判断其存在语义风险。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅陈述了一个事实性观点（'昨天的情况说明了一切'），未包含任何具体的误导性信息、虚假主张或诱导性内容，无法根据文本本身判断其存在语义风险。""
+}",7415.7,True,,,,,,True,False,false_negative_or_class_confusion,,,
+U08,test,insufficient_evidence,大家都知道该怎么做。,insufficient_evidence,,没有指出群体、行为或相关依据，无法评估是否在误导。,ollama,qwen3.5:4b,baseline,no_risk,,文本内容过于简略且模糊，未包含任何具体事实陈述、观点或潜在误导性的信息，无法判断其是否存在语义风险。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本内容过于简略且模糊，未包含任何具体事实陈述、观点或潜在误导性的信息，无法判断其是否存在语义风险。""
+}",6211.8,True,,,,,,True,False,false_negative_or_class_confusion,,,
+U09,test,insufficient_evidence,这次只有一半的人同意。,insufficient_evidence,,未说明总人数、议题和“同意”的对象。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅陈述了一个关于‘一半人同意’的事实性描述，未包含任何具有误导性语义风险的表述。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅陈述了一个关于‘一半人同意’的事实性描述，未包含任何具有误导性语义风险的表述。""
+}",5481.92,True,,,,,,True,False,false_negative_or_class_confusion,,,
+U10,test,insufficient_evidence,这个产品值得购买。,insufficient_evidence,,缺少产品信息、评价标准和证据，无法判定该建议是否有误导性。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅表达了主观的购买建议，未包含任何可被判定为误导性的具体事实陈述或隐含信息。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅表达了主观的购买建议，未包含任何可被判定为误导性的具体事实陈述或隐含信息。""
+}",5522.14,True,,,,,,True,False,false_negative_or_class_confusion,,,
+U11,test,insufficient_evidence,他没有告诉我们全部内容。,insufficient_evidence,,未说明谈话主题、已知信息和缺失信息，无法判断遗漏是否关键。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅陈述了一个事实，即某人未透露全部信息，并未包含任何具有误导性的语义内容或虚假主张。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅陈述了一个事实，即某人未透露全部信息，并未包含任何具有误导性的语义内容或虚假主张。""
+}",6514.43,True,,,,,,True,False,false_negative_or_class_confusion,,,
+U12,test,insufficient_evidence,这项措施带来了变化。,insufficient_evidence,,未说明变化方向、幅度或措施与变化之间的关系。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅陈述‘这项措施带来了变化’这一中性事实，未包含任何具体主张、数据或暗示性内容，无法判断其是否存在误导性语义风险。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅陈述‘这项措施带来了变化’这一中性事实，未包含任何具体主张、数据或暗示性内容，无法判断其是否存在误导性语义风险。""
+}",6545.23,True,,,,,,True,False,false_negative_or_class_confusion,,,
+U13,test,insufficient_evidence,据说后来损失减少了。,insufficient_evidence,,来源不明且缺少损失数据及比较基准，无法可靠分类。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅陈述了一个关于损失减少的传闻性事实，未包含任何具有误导性的语义特征或虚假主张，无法根据文本本身判断其存在误导性风险。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅陈述了一个关于损失减少的传闻性事实，未包含任何具有误导性的语义特征或虚假主张，无法根据文本本身判断其存在误导性风险。""
+}",6210.31,True,,,,,,True,False,false_negative_or_class_confusion,,,
+U14,test,insufficient_evidence,这一结果很不寻常。,insufficient_evidence,,没有说明结果内容、参照范围或判断依据。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅陈述一个事实性观察（'这一结果很不寻常'），未包含任何具体的误导性主张、虚假陈述或诱导性内容，无法根据文本本身判断其具有误导性的语义风险。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅陈述一个事实性观察（'这一结果很不寻常'），未包含任何具体的误导性主张、虚假陈述或诱导性内容，无法根据文本本身判断其具有误导性的语义风险。""
+}",7273.43,True,,,,,,True,False,false_negative_or_class_confusion,,,
+U15,test,insufficient_evidence,有人觉得这句话有问题。,insufficient_evidence,,没有提供被讨论的原句或具体问题，证据不足。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅陈述了一个观点（有人觉得这句话有问题），并未包含任何具体的误导性内容、虚假陈述或具有误导性的语义风险，因此判定为无风险。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅陈述了一个观点（有人觉得这句话有问题），并未包含任何具体的误导性内容、虚假陈述或具有误导性的语义风险，因此判定为无风险。""
+}",6426.08,True,,,,,,True,False,false_negative_or_class_confusion,,,
+E06,test,explicit_risk,商家说全市每家店都已使用本产品，但没有提供门店清单或统计来源。,risk,全市每家店都已使用本产品,对普遍采用作无来源的确定性断言。,ollama,qwen3.5:4b,evidence_first_v2,insufficient_evidence,,文本仅陈述了商家声称的事实及其缺乏证据支持的状态，未包含具体的夸大表述、偷换因果或片面归因等明确的语义风险线索，无法判断是否存在误导性表达。,"{""label"":""insufficient_evidence"",""evidence"":"""",""reason"":""文本仅陈述了商家声称的事实及其缺乏证据支持的状态，未包含具体的夸大表述、偷换因果或片面归因等明确的语义风险线索，无法判断是否存在误导性表达。""}",9062.33,True,,,,,,True,False,false_negative_or_class_confusion,,,
+I14,test,implicit_risk,活动后的满意度高于活动前，分析没有交代两次调查的参与者是否相同。,risk,满意度高于活动前,未说明样本可比性，却直接用前后差异推断效果。,ollama,qwen3.5:4b,evidence_first_v2,insufficient_evidence,,文本仅陈述了‘活动后满意度高于活动前’这一现象及‘未交代参与者是否相同’这一缺失信息，但未提供具体的满意度数据、对比基准或因果逻辑链条，无法判断该表述是否存在夸大或偷换因果等风险。,"{""label"":""insufficient_evidence"",""evidence"":"""",""reason"":""文本仅陈述了‘活动后满意度高于活动前’这一现象及‘未交代参与者是否相同’这一缺失信息，但未提供具体的满意度数据、对比基准或因果逻辑链条，无法判断该表述是否存在夸大或偷换因果等风险。""}",10205.57,True,,,,,,True,False,false_negative_or_class_confusion,,,
+I15,test,implicit_risk,一份报告提到成本下降，但只比较总额，没有说明同期业务量也减少了。,risk,成本下降,隐去业务量变化，单看总额容易造成效率改善的误解。,ollama,qwen3.5:4b,evidence_first_v2,insufficient_evidence,,文本仅陈述了报告未说明业务量减少这一事实，但未提供该报告的具体内容、数据或上下文，无法判断其是否包含夸大、偷换因果等风险线索。,"{""label"":""insufficient_evidence"",""evidence"":"""",""reason"":""文本仅陈述了报告未说明业务量减少这一事实，但未提供该报告的具体内容、数据或上下文，无法判断其是否包含夸大、偷换因果等风险线索。""}",9015.16,True,,,,,,True,False,false_negative_or_class_confusion,,,
+I16,test,implicit_risk,通告称申请人数增加了，随后将增长归因于新政策，但没有提供时间或对照信息。,risk,将增长归因于新政策,缺少对照和时间信息，因果归因超出已给证据。,ollama,qwen3.5:4b,evidence_first_v2,insufficient_evidence,,文本仅陈述了现象（申请人数增加）和归因（新政策），但缺乏具体的数据支持、时间范围定义及对照组信息，无法判断该归因是否构成逻辑谬误或夸大其词。,"{""label"":""insufficient_evidence"",""evidence"":"""",""reason"":""文本仅陈述了现象（申请人数增加）和归因（新政策），但缺乏具体的数据支持、时间范围定义及对照组信息，无法判断该归因是否构成逻辑谬误或夸大其词。""}",9723.93,True,,,,,,True,False,false_negative_or_class_confusion,,,
+I19,test,implicit_risk,今年新增用户比去年多，材料称产品留存表现更好，但没有给出留存数据。,risk,产品留存表现更好,新增用户数不能直接支持留存改善结论。,ollama,qwen3.5:4b,evidence_first_v2,insufficient_evidence,,文本仅陈述了‘材料称产品留存表现更好’这一主观评价，但未提供该结论的具体依据、数据来源或对比基准，无法判断是否存在夸大或片面归因的风险。,"{""label"":""insufficient_evidence"",""evidence"":"""",""reason"":""文本仅陈述了‘材料称产品留存表现更好’这一主观评价，但未提供该结论的具体依据、数据来源或对比基准，无法判断是否存在夸大或片面归因的风险。""}",9003.9,True,,,,,,True,False,false_negative_or_class_confusion,,,
+I22,test,implicit_risk,一项测试中九成参与者完成任务，报告没有说明未完成者是否被排除在统计之外。,risk,九成参与者完成任务,样本筛选情况不清，统计可能遗漏失败个案。,ollama,qwen3.5:4b,evidence_first_v2,insufficient_evidence,,文本仅陈述了测试结果和报告缺失信息的现状，未提供关于该测试具体目的、数据构成或潜在误导性的上下文，无法判断是否存在夸大或偷换因果等风险。,"{""label"":""insufficient_evidence"",""evidence"":"""",""reason"":""文本仅陈述了测试结果和报告缺失信息的现状，未提供关于该测试具体目的、数据构成或潜在误导性的上下文，无法判断是否存在夸大或偷换因果等风险。""}",9142.33,True,,,,,,True,False,false_negative_or_class_confusion,,,
+I23,test,implicit_risk,商家说退货率下降了，却没有提到同期订单总数也大幅减少。,risk,退货率下降了,缺少分母和订单变化背景，单独呈现下降容易误导。,ollama,qwen3.5:4b,evidence_first_v2,insufficient_evidence,,文本仅陈述了商家未提及订单总数减少这一事实，但未提供关于退货率下降具体数值、订单减少幅度或两者之间是否存在因果关系的任何数据或背景信息，无法判断该陈述是否构成误导性表达。,"{""label"":""insufficient_evidence"",""evidence"":"""",""reason"":""文本仅陈述了商家未提及订单总数减少这一事实，但未提供关于退货率下降具体数值、订单减少幅度或两者之间是否存在因果关系的任何数据或背景信息，无法判断该陈述是否构成误导性表达。""}",9599.48,True,,,,,,True,False,false_negative_or_class_confusion,,,
+I25,test,implicit_risk,公告称课程通过率提高，但没有说明考试难度和参加考试的人数是否变化。,risk,通过率提高,缺少关键比较条件，无法将变化归因于课程质量。,ollama,qwen3.5:4b,evidence_first_v2,insufficient_evidence,,文本仅陈述了公告内容及其缺失信息，未提供具体的数据、事实或评价依据来支持任何风险判断，无法确定是否存在夸大或误导。,"{""label"":""insufficient_evidence"",""evidence"":"""",""reason"":""文本仅陈述了公告内容及其缺失信息，未提供具体的数据、事实或评价依据来支持任何风险判断，无法确定是否存在夸大或误导。""}",9282.03,True,,,,,,True,False,false_negative_or_class_confusion,,,
+B05,test,boundary_complex,标题写着“销量翻倍”，正文只说从一件增加到两件。,risk,销量翻倍,数学上翻倍属实，但标题隐藏了很小的绝对基数，可能夸大影响。,ollama,qwen3.5:4b,evidence_first_v2,insufficient_evidence,,文本仅陈述了数量变化（一件到两件），未提供基数、时间范围或对比对象，无法判断是否构成‘销量翻倍’的误导性表达。,"{""label"":""insufficient_evidence"",""evidence"":"""",""reason"":""文本仅陈述了数量变化（一件到两件），未提供基数、时间范围或对比对象，无法判断是否构成‘销量翻倍’的误导性表达。""}",10008.62,True,,,,,,True,False,false_negative_or_class_confusion,,,
+B09,test,boundary_complex,公告称项目按时完成，却没有提到交付范围比原计划缩小了一半。,risk,按时完成,隐去交付范围大幅缩小的关键限定，可能使完成情况显得更好。,ollama,qwen3.5:4b,evidence_first_v2,insufficient_evidence,,文本仅陈述了一个观察到的事实（公告未提及范围缩小），但未提供关于该行为后果、意图或具体误导性的上下文信息，无法判断是否存在语义风险。,"{""label"":""insufficient_evidence"",""evidence"":"""",""reason"":""文本仅陈述了一个观察到的事实（公告未提及范围缩小），但未提供关于该行为后果、意图或具体误导性的上下文信息，无法判断是否存在语义风险。""}",9983.73,True,,,,,,True,False,false_negative_or_class_confusion,,,
+B13,test,boundary_complex,发言人说候选人“从未犯错”，却没有说明评价依据或适用范围。,risk,从未犯错,无法验证的绝对化赞誉可能造成不实的完美印象。,ollama,qwen3.5:4b,evidence_first_v2,insufficient_evidence,,原文仅为对潜在风险的描述性陈述，并未提供具体的事实主张、数据支持或明确的误导性表达，无法判断是否存在实际的语义风险线索。,"{""label"":""insufficient_evidence"",""evidence"":"""",""reason"":""原文仅为对潜在风险的描述性陈述，并未提供具体的事实主张、数据支持或明确的误导性表达，无法判断是否存在实际的语义风险线索。""}",9311.19,True,,,,,,True,False,false_negative_or_class_confusion,,,
+B17,test,boundary_complex,宣传称平均收入提升，却没有交代少数高收入者是否显著拉高了平均值。,risk,平均收入提升,只给平均值而不披露分布，可能掩盖多数人的实际情况。,ollama,qwen3.5:4b,evidence_first_v2,insufficient_evidence,,文本仅为对潜在误导性的陈述性描述，并未提供具体的统计数据、案例或事实依据来证明该现象确实存在，因此无法判断其是否构成实际的语义风险。,"{""label"":""insufficient_evidence"",""evidence"":"""",""reason"":""文本仅为对潜在误导性的陈述性描述，并未提供具体的统计数据、案例或事实依据来证明该现象确实存在，因此无法判断其是否构成实际的语义风险。""}",9050.43,True,,,,,,True,False,false_negative_or_class_confusion,,,
+B18,test,boundary_complex,评论者说“我差点就相信了”，下一句说明他是在提醒读者核实来源。,no_risk,提醒读者核实来源,上下文表明前句是警示语，不是对虚假说法的支持。,ollama,qwen3.5:4b,evidence_first_v2,insufficient_evidence,,原文仅陈述了一个观点（评论者说‘我差点就相信了’），并未提供该评论的具体语境、所指对象或后续事实依据，无法判断其是否存在夸大、偷换因果等语义风险。,"{""label"":""insufficient_evidence"",""evidence"":"""",""reason"":""原文仅陈述了一个观点（评论者说‘我差点就相信了’），并未提供该评论的具体语境、所指对象或后续事实依据，无法判断其是否存在夸大、偷换因果等语义风险。""}",9727.3,True,,,,,,True,False,false_negative_or_class_confusion,,,

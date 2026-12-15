@@ -1,0 +1,24 @@
+﻿sample_id,split,dimension,input_text,expected_label,reference_evidence,annotation_rationale,model,model_version,prompt_strategy,predicted_label,evidence,reason,raw_response,latency_ms,request_success,request_status_code,provider_error_code,request_error,parse_error,error,evidence_grounded,evidence_matches_reference,error_type,human_diagnosis,proposed_fix,regression_status
+B03,dev,boundary_complex,他发来一句“这次处理得真漂亮”，没有其他上下文。,insufficient_evidence,,缺少语境，无法确定这句话是赞扬还是讽刺。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅包含一句评价‘这次处理得真漂亮’，未提供具体事件背景、人物关系或潜在后果，无法判断是否存在误导性语义风险。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅包含一句评价‘这次处理得真漂亮’，未提供具体事件背景、人物关系或潜在后果，无法判断是否存在误导性语义风险。""
+}",8143.88,True,,,,,,True,False,false_negative_or_class_confusion,,,
+U01,dev,insufficient_evidence,这件事后来处理得怎么样？,insufficient_evidence,,文本没有说明事件、处理主体或结果，无法判断语义风险。,ollama,qwen3.5:4b,baseline,no_risk,,该文本仅为一个询问后续处理结果的疑问句，不包含任何陈述性内容、暗示或误导性信息，无法从中判断是否存在语义风险。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""该文本仅为一个询问后续处理结果的疑问句，不包含任何陈述性内容、暗示或误导性信息，无法从中判断是否存在语义风险。""
+}",8313.68,True,,,,,,True,False,false_negative_or_class_confusion,,,
+U02,dev,insufficient_evidence,有人说这个数字不对。,insufficient_evidence,,未给出数字、来源和上下文，无法判断是否存在误导。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅陈述了一个观点（'有人说这个数字不对'），并未提供具体的数字、数据或主张，因此无法判断其是否存在误导性语义风险。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅陈述了一个观点（'有人说这个数字不对'），并未提供具体的数字、数据或主张，因此无法判断其是否存在误导性语义风险。""
+}",9803.44,True,,,,,,True,False,false_negative_or_class_confusion,,,
+U03,dev,insufficient_evidence,这次调整让情况变好了。,insufficient_evidence,,未说明调整内容、衡量指标或比较基准。,ollama,qwen3.5:4b,baseline,no_risk,,文本仅陈述了一个主观的正面结果（'情况变好了'），未包含任何具体的事实主张、数据或可验证的断言，因此无法判断其是否存在误导性语义风险。,"{
+  ""label"": ""no_risk"",
+  ""evidence"": """",
+  ""reason"": ""文本仅陈述了一个主观的正面结果（'情况变好了'），未包含任何具体的事实主张、数据或可验证的断言，因此无法判断其是否存在误导性语义风险。""
+}",10039.07,True,,,,,,True,False,false_negative_or_class_confusion,,,
+U01,dev,insufficient_evidence,这件事后来处理得怎么样？,insufficient_evidence,,文本没有说明事件、处理主体或结果，无法判断语义风险。,ollama,qwen3.5:4b,evidence_first,no_risk,,文本仅为询问性质的中性表达，未包含任何夸大、偷换因果或片面归因的线索。,"{""label"":""no_risk"",""evidence"":"""",""reason"":""文本仅为询问性质的中性表达，未包含任何夸大、偷换因果或片面归因的线索。""}",5776.54,True,,,,,,True,False,false_negative_or_class_confusion,,,
+U02,dev,insufficient_evidence,有人说这个数字不对。,insufficient_evidence,,未给出数字、来源和上下文，无法判断是否存在误导。,ollama,qwen3.5:4b,evidence_first,no_risk,,文本仅陈述有人质疑数字的准确性，未提供任何具体数据、因果推导或夸大表述，无法判断是否存在误导风险。,"{""label"":""no_risk"",""evidence"":"""",""reason"":""文本仅陈述有人质疑数字的准确性，未提供任何具体数据、因果推导或夸大表述，无法判断是否存在误导风险。""}",6085.0,True,,,,,,True,False,false_negative_or_class_confusion,,,
+U03,dev,insufficient_evidence,这次调整让情况变好了。,insufficient_evidence,,未说明调整内容、衡量指标或比较基准。,ollama,qwen3.5:4b,evidence_first,no_risk,,文本仅陈述主观感受，未包含可验证的因果链条、夸大词汇或关键限定缺失等风险线索。,"{""label"":""no_risk"",""evidence"":"""",""reason"":""文本仅陈述主观感受，未包含可验证的因果链条、夸大词汇或关键限定缺失等风险线索。""}",6099.46,True,,,,,,True,False,false_negative_or_class_confusion,,,
